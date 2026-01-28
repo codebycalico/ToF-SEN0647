@@ -4,10 +4,13 @@
  * https://wiki.dfrobot.com/SKU_SEN0647_TOF_laser_ranging_sensor_25m#target_4
  * https://www.digikey.com/en/products/detail/dfrobot/SEN0647/27526971
  * https://www.dfrobot.com/product-2921.html?srsltid=AfmBOoqskE2FtzfhmlygvSdU_PQ_8sYrAMtkjHdQpz-mtv6iKmeJHDVV
- * 
+ *
  * Will need to use SoftwareSerial library to have multiple serials working at once
  * https://docs.arduino.cc/learn/built-in-libraries/software-serial/
+ * https://www.pjrc.com/teensy/td_libs_SoftwareSerial.html
+ *
  */
+
 #include <loadleds.h>
 
 typedef struct
